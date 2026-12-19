@@ -1,16 +1,65 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=Cybersecurity+%7C+Ethical+Hacking;Linux+%7C+Python+%7C+Network+Security;Security+Operations+%7C+Threat+Detection;Learn.+Build.+Analyze.+Secure." />
+  <br/>
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-00ff99?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OS-Linux-black?style=for-the-badge&logo=linux" />
+  <img src="https://img.shields.io/badge/Code-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</div>
 
-<!--
-**Cipher-Hex837/Cipher-Hex837** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 ABOUT ME
 
-Here are some ideas to get you started:
+Cybersecurity practitioner focused on Ethical Hacking, Security Operations and Network Defense.
+My goal is to understand, analyze and secure modern IT infrastructures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+--- 
+
+🛡️ CYBERSECURITY FOCUS
+
+- 🔍 Network Reconnaissance & Scanning
+- 🐍 Python Security Automation
+- 🐧 Linux Security & Administration
+- 🔐 Ethical Hacking & Vulnerability Assessment
+- 📊 SIEM & Log Analysis
+- 🎯 Threat Detection & Incident Response
+- 🌐 Network Security
+
+---
+
+🎓 TRAINING & CERTIFICATIONS
+
+- Ethical Hacking Essentials (EHE)
+- Certified Ethical Hacker (CEH) 
+- CompTIA Security+
+
+---
+
+🚀 GITHUB PROJECTS
+
+My repositories focus on practical cybersecurity applications:
+
+Project| Description
+Python Security Tools| Security automation
+Network Scanner| Network reconnaissance
+Linux Log Analyzer| Security event analysis
+Security Auditor| Linux system auditing
+SOC Toolkit| Security monitoring tools
+
+Projects are progressively developed, tested and documented.
+
+---
+
+📊 GITHUB STATISTICS
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Cipher-Hex837&show_icons=true&theme=chartreuse-dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cipher-Hex837&layout=compact&theme=chartreuse-dark&hide_border=true" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Cipher-Hex837&theme=chartreuse-dark&hide_border=true" />
+</div>
+
+<div align="center">"THINK LIKE AN ATTACKER. DEFEND LIKE A PROFESSIONAL."
+
+## 🐍 Contribution Snake
+
+![Snake animation](https://raw.githubusercontent.com/Cipher-Hex837/Cipher-Hex837/output/github-contribution-grid-snake-dark.svg)
+
