@@ -51,15 +51,15 @@ Projects are progressively developed, tested and documented.
 📊 GITHUB STATISTICS
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Cipher-Hex837&show_icons=true&theme=chartreuse-dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cipher-Hex837&layout=compact&theme=chartreuse-dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ByteMeHash&show_icons=true&theme=chartreuse-dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteMeHash7&layout=compact&theme=chartreuse-dark&hide_border=true" />
   <br/>
-  <img src="https://streak-stats.demolab.com?user=Cipher-Hex837&theme=chartreuse-dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=ByteMeHash&theme=chartreuse-dark&hide_border=true" />
 </div>
 
 <div align="center">"THINK LIKE AN ATTACKER. DEFEND LIKE A PROFESSIONAL."
 
 ## 🐍 Contribution Snake
 
-![Snake animation](https://raw.githubusercontent.com/Cipher-Hex837/Cipher-Hex837/output/github-contribution-grid-snake-dark.svg)
+![Snake animation](https://raw.githubusercontent.com/ByteMeHash/ByteMeHash/output/github-contribution-grid-snake-dark.svg)
 
