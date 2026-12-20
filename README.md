@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=Cybersecurity+%7C+Ethical+Hacking+%7CPentester;Linux+%7C+Python+%7C+Network+Security;Security+Operations+%7C+Threat+Detection;Learn.+Build.+Analyze.+Secure." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=Cybersecurity+%7C+Ethical+Hacking+%7C+Pentester;Linux+%7C+Python+%7C+Network+Security;Security+Operations+%7C+Threat+Detection;Learn.+Build.+Analyze.+Secure." />
   <br/>
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-00ff99?style=for-the-badge" />
   <img src="https://img.shields.io/badge/OS-Linux-black?style=for-the-badge&logo=linux" />
