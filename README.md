@@ -3,7 +3,7 @@
   <br/>
   <img src="https://img.shields.io/badge/PENTESTER-DC143C?style=for-the-badge&logo=hackthebox&logoColor=white" />
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-00ff99?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OS-Linux-black?style=for-the-badge&logo=linux" />
+  <img src="https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux" />
   <img src="https://img.shields.io/badge/Code-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </div>
 
