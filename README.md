@@ -15,7 +15,7 @@ My goal is to understand, analyze and secure modern IT infrastructures.
 
 🛡️ CYBERSECURITY FOCUS
 
-- ⚔️ Pentester
+- ⚔️ Penetration Testing
 - 🔍 Network Reconnaissance & Scanning
 - 🐍 Python Security Automation
 - 🐧 Linux Security & Administration
