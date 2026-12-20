@@ -52,7 +52,7 @@ Projects are progressively developed, tested and documented.
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ByteMeHash&show_icons=true&theme=chartreuse-dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteMeHash7&layout=compact&theme=chartreuse-dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteMeHash&layout=compact&theme=chartreuse-dark&hide_border=true" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=ByteMeHash&theme=chartreuse-dark&hide_border=true" />
 </div>
