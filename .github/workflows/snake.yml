@@ -32,11 +32,18 @@ jobs:
         env:
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTPUT_DIR: stats-dist
+
+      - name: Assemble generated images
+        run: |
+          mkdir -p publish
+          cp -R dist/. publish/
+          cp -R stats-dist/. publish/
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: publish
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
