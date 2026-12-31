@@ -59,7 +59,7 @@ Projects are progressively developed, tested and documented.
   <img src="https://streak-stats.demolab.com?user=On3Byte-bit&amp;theme=dark&amp;hide_border=true&amp;v=2" />
 </div>
 
-<div align="center">"THINK LIKE AN ATTACKER. DEFEND LIKE A PROFESSIONAL."
+<div align="center">"THINK OUTSIDE THE BOX."
 
 ## 🐍 Contribution Snake
 
