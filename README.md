@@ -53,8 +53,8 @@ Projects are progressively developed, tested and documented.
 📊 GITHUB STATISTICS
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=On3Byte-bit&amp;show_icons=true&amp;theme=chartreuse-dark&amp;hide_border=true&amp;v=2" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=On3Byte-bit&amp;layout=compact&amp;theme=chartreuse-dark&amp;hide_border=true&amp;v=2" />
+  <img height="165" src="https://raw.githubusercontent.com/On3Byte-bit/On3Byte-bit/output/github-stats.svg" />
+  <img height="165" src="https://raw.githubusercontent.com/On3Byte-bit/On3Byte-bit/output/top-langs.svg" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=On3Byte-bit&amp;theme=dark&amp;hide_border=true&amp;v=2" />
 </div>
