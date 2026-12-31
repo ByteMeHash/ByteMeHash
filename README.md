@@ -59,8 +59,8 @@ Projects are progressively developed, tested and documented.
   <img src="https://streak-stats.demolab.com?user=On3Byte-bit&amp;theme=dark&amp;hide_border=true&amp;v=2" />
 </div>
 
-<div align="center">"THINK OUTSIDE THE BOX."
-![HTB Stats](https://hackthebox.eu)
+<div align="center">"THINK OUTSIDE THE BOX ⬢."
+
 ## 🐍 Contribution Snake
 
 ![Snake animation](https://raw.githubusercontent.com/On3Byte-bit/On3Byte-bit/output/github-contribution-grid-snake-dark.svg)
