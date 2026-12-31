@@ -39,12 +39,12 @@ My goal is to understand, analyze and secure modern IT infrastructures.
 
 My repositories focus on practical cybersecurity applications:
 
-Project| Description
-Python Security Tools| Security automation
-Network Scanner| Network reconnaissance
-Linux Log Analyzer| Security event analysis
-Security Auditor| Linux system auditing
-SOC Toolkit| Security monitoring tools
+Project | Description
+Python Security Tools | Security automation
+Network Scanner | Network reconnaissance
+Linux Log Analyzer | Security event analysis
+Security Auditor | Linux system auditing
+SOC Toolkit | Security monitoring tools
 
 Projects are progressively developed, tested and documented.
 
