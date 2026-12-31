@@ -53,10 +53,10 @@ Projects are progressively developed, tested and documented.
 📊 GITHUB STATISTICS
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=On3Byte-bit&show_icons=true&theme=chartreuse-dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=On3Byte-bit&layout=compact&theme=chartreuse-dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=On3Byte-bit&show_icons=true&theme=chartreuse-dark&hide_border=true&v=2" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=On3Byte-bit&layout=compact&theme=chartreuse-dark&hide_border=true&v=2" />
   <br/>
-  <img src="https://streak-stats.demolab.com?user=On3Byte-bit&theme=chartreuse-dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=On3Byte-bit&theme=chartreuse-dark&hide_border=true&v=2" />
 </div>
 
 <div align="center">"THINK LIKE AN ATTACKER. DEFEND LIKE A PROFESSIONAL."
