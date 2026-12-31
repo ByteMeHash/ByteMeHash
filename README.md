@@ -60,7 +60,7 @@ Projects are progressively developed, tested and documented.
 </div>
 
 <div align="center">"THINK OUTSIDE THE BOX."
-
+![HTB Stats](https://hackthebox.eu)
 ## 🐍 Contribution Snake
 
 ![Snake animation](https://raw.githubusercontent.com/On3Byte-bit/On3Byte-bit/output/github-contribution-grid-snake-dark.svg)
