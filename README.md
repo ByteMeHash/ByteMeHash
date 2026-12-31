@@ -29,8 +29,8 @@ My goal is to understand, analyze and secure modern IT infrastructures.
 
 🎓 TRAINING & CERTIFICATIONS
 - Pekit Security 
-- Certified Ethical Hacker (CEH)
-- CPTS
+- Ethical Hacking Essentials EHE 
+- CPTS Hack The Box 
 - CompTIA Security+
 
 ---
