@@ -4,6 +4,7 @@
   <img src="https://img.shields.io/badge/PENTESTER-DC143C?style=for-the-badge&logo=hackthebox&logoColor=white" />
   <img src="https://img.shields.io/badge/Cybersecurity-00ff99?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux" />
+  <img src="https://img.shields.io/badge/Bash_Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
   <img src="https://img.shields.io/badge/Code-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </div>
 
@@ -64,4 +65,3 @@ Projects are progressively developed, tested and documented.
 ## 🐍 Contribution Snake
 
 ![Snake animation](https://raw.githubusercontent.com/On3Byte-bit/On3Byte-bit/output/github-contribution-grid-snake-dark.svg)
-
